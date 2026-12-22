@@ -1,47 +1,47 @@
-# Git and GitHub cheat sheet
+# Git and GitHub commands
 
-## GitHub web workflow
+## On the website
 
 1. Open or fork a repository.
-2. Create a branch before making a change.
-3. Edit one focused part of the project.
-4. Commit with an action-oriented message.
+2. Create a branch before you change anything.
+3. Edit one part of the project.
+4. Commit with a message that starts with a verb.
 5. Open a pull request into the default branch.
-6. Read review feedback and update the branch.
-7. Merge when the change is understood and checks are acceptable.
-8. Delete the branch when it is no longer useful.
+6. Read the review and update the branch.
+7. Merge when the change is understood and the checks have passed.
+8. Delete the branch when you no longer need it.
 
-## Core Git commands
+## On your computer
 
-| Intent | Command |
+| To | Command |
 | --- | --- |
-| Check current state | git status |
-| See branches | git branch |
-| Create and switch branch | git switch -c feature/my-change |
-| Stage a file | git add path/to/file |
-| Create a commit | git commit -m "Describe the change" |
-| Show recent history | git log --oneline |
-| Compare changes | git diff |
-| Publish a branch | git push -u origin feature/my-change |
-| Update local default branch | git pull |
+| See the current state | `git status` |
+| List the branches | `git branch` |
+| Create a branch and switch to it | `git switch -c feature/my-change` |
+| Stage a file | `git add path/to/file` |
+| Make a commit | `git commit -m "Describe the change"` |
+| See the recent history | `git log --oneline` |
+| Compare changes | `git diff` |
+| Publish a branch | `git push -u origin feature/my-change` |
+| Update the local default branch | `git pull` |
 
-## Good commit messages
+## Commit messages
 
-Prefer:
+These tell the reader what happened:
 
-- Add learner profile starter
-- Clarify pull request review steps
-- Fix broken lab link
+- `Add learner profile starter`
+- `Clarify pull request review steps`
+- `Fix broken lab link`
 
-Avoid:
+These do not:
 
-- stuff
-- update
-- final final
+- `stuff`
+- `update`
+- `final final`
 
-## Safety reminders
+## Safety
 
-- Inspect staged files before committing.
-- Never paste a password or API key into a repository.
-- Use a safe sample instead of real customer data.
-- If a secret is exposed, revoke or rotate it immediately.
+- Look at what is staged before you commit.
+- Never paste a password or an API key into a repository.
+- Use made up samples in place of real customer data.
+- If a secret gets out, revoke or change it at once.

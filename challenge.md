@@ -1,42 +1,42 @@
-# Final challenge — Ship a small improvement
+# Final challenge
 
-**Suggested time:** 30–45 minutes
+**Time:** 30 to 45 minutes
 
-Complete a small, end-to-end GitHub workflow in a practice repository.
+Take one small improvement through the whole workflow in a practice repository.
 
-## Choose one improvement
+## Choose an improvement
 
 - Add a useful section to a README.
 - Add a small example file.
-- Improve a contributor instruction.
-- Add a safe issue template or documentation example.
+- Make an instruction for contributors clearer.
+- Add an issue template or an example to the documentation.
 
-## Required workflow
+## Steps
 
-1. Open an issue describing the improvement.
-2. Create a branch with a descriptive name.
-3. Make one or more focused commits.
-4. Open a pull request that references the issue.
-5. Ask for or perform a review.
-6. Confirm the validation workflow passes.
-7. Merge the PR, or leave it open with a written next step.
-8. Update the Project status.
+1. Open an issue that describes the improvement.
+2. Create a branch with a name that says what it is for.
+3. Make one or more commits, each with one change.
+4. Open a pull request that mentions the issue.
+5. Ask for a review, or do one.
+6. Check that the workflow passes.
+7. Merge the pull request, or leave it open with a written next step.
+8. Update the status in the Project.
 
-## Reflection
+## Look back
 
-Write three short answers in the PR description:
+Write three short answers in the description of the pull request:
 
-- Which GitHub object helped you most: issue, branch, commit, PR, Project, or Action?
-- What would you change before inviting an outside contributor?
-- What is one habit you will carry into your next repository?
+- Which helped you most: the issue, the branch, the commit, the pull request, the Project or the Action?
+- What would you change before you invite someone from outside to contribute?
+- Which habit will you take to your next repository?
 
-## Completion checklist
+## You are done when
 
-- [ ] Issue created.
-- [ ] Branch created.
-- [ ] Focused commit made.
-- [ ] Pull request opened.
-- [ ] Review completed.
-- [ ] Action result inspected.
-- [ ] Project status updated.
-- [ ] Reflection written.
+- [ ] The issue is written.
+- [ ] The branch exists.
+- [ ] The commit holds one change.
+- [ ] The pull request is open or merged.
+- [ ] There was a review.
+- [ ] You read the result of the Action.
+- [ ] The Project shows the right status.
+- [ ] The three answers are written.

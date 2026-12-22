@@ -1,17 +1,15 @@
 ## What changed?
 
-Describe the change in one or two sentences.
+One or two sentences.
 
 ## Why?
 
-Explain the learner problem this solves.
+The problem this solves for a learner.
 
-## How to verify
+## How to check it
 
-- [ ] Read the changed instructions.
-- [ ] Followed the relevant exercise.
-- [ ] Checked links or examples.
+- [ ] I read the changed instructions again.
+- [ ] I followed the exercise they belong to.
+- [ ] I checked the links and examples.
 
-## Reviewer question
-
-Ask one focused question for the reviewer.
+## A question for the reviewer

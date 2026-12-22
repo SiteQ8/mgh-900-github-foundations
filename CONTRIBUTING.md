@@ -1,20 +1,20 @@
-# Contributing to the course repository
+# Contributing
 
-This repository is designed for learning. Contributions should make the material clearer, safer, or easier to practice.
+This repository is for learning, so a contribution should make the material clearer, safer or easier to practise.
 
-## Before opening a pull request
+## Before you open a pull request
 
-- Keep changes focused and explain the learning goal.
-- Do not include passwords, API keys, private data, or copyrighted material you do not have permission to share.
-- Check links and Markdown formatting.
-- Use the pull request template.
+- Keep to one change, and say what it helps a learner do.
+- Leave out passwords, API keys, private data and anything you do not have permission to share.
+- Check the links and the Markdown.
+- Copy the text of `templates/pull_request_template.md` into the description.
 - Be specific and respectful in review comments.
 
-## Suggested contribution types
+## Good first contributions
 
-- Clarify a confusing instruction.
-- Fix a broken link or typo.
-- Add an accessible example.
-- Improve an exercise's success check.
+- Make an instruction clearer.
+- Fix a broken link or a typo.
+- Add an example.
+- Improve the list at the end of a lab.
 
-Small improvements are welcome; explain larger changes in an issue first.
+Small changes are welcome. For a larger one, open an issue first.

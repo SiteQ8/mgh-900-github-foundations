@@ -1,29 +1,29 @@
-# Lab 02 — Commits and branches
+# Lab 2: Commits and branches
 
-**Time:** 35–45 minutes  
-**Goal:** Make an isolated, explainable change.
+**Time:** 35 to 45 minutes  
+**Goal:** Make one change on its own branch.
 
-## Scenario
+## The case
 
-The default branch should remain usable while you work on a new idea. You will add a short learner profile without changing the default branch directly.
+The default branch should keep working while you try a new idea. You will add a short profile of yourself without touching the default branch.
 
-## Tasks
+## Steps
 
-1. In your practice repository, create a branch named student/<your-name>.
-2. Open starter/profile.md, copy it into your practice repository if needed, and replace the placeholders with safe, non-sensitive information.
-3. Keep the change focused: edit only the profile file.
-4. Commit with a message such as Add learner profile.
-5. Compare your branch with the default branch and identify the changed file.
-6. Return to the default branch and confirm that your change is not there yet.
+1. In your practice repository, create a branch named `student/<your-name>`.
+2. Open `starter/profile.md`, copy it into your practice repository if it is not there, and fill in the blanks with information that is safe to publish.
+3. Change only that file.
+4. Commit with a message such as `Add learner profile`.
+5. Compare your branch with the default branch and find the file that changed.
+6. Go back to the default branch and check that your change is not there yet.
 
-## Commit quality test
+## Is it a good commit?
 
-A useful commit answers three questions: What changed? Why does this change belong together? Could a reviewer understand it without opening ten unrelated files?
+Three questions tell you. What changed? Why do these changes belong together? Could a reviewer understand them without opening ten other files?
 
-## Success check
+## You are done when
 
-- [ ] The branch has a descriptive name.
-- [ ] The default branch is unchanged.
-- [ ] The commit contains one focused change.
-- [ ] The commit message uses an action verb.
-- [ ] The change contains no secrets or sensitive information.
+- [ ] The name of the branch says what it is for.
+- [ ] The default branch has not changed.
+- [ ] The commit holds one change.
+- [ ] The commit message starts with a verb.
+- [ ] There are no secrets or sensitive information in the change.

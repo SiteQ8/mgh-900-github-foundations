@@ -1,12 +1,10 @@
-# Course improvement
+# An idea for the course
 
-Suggest a safer, clearer, or more useful learning activity.
+## What would it help a learner do?
 
-## Learner need
+## What would change?
 
-## Proposed change
-
-## Acceptance criteria
+## How will we know it is done?
 
 - [ ]
 - [ ]

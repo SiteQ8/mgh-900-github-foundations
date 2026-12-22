@@ -1,6 +1,6 @@
 # Learner profile
 
-Replace the placeholders on your own branch. Keep this safe for a public repository.
+Fill in the blanks on your own branch. Anyone can read a public repository, so write only what you are happy to publish.
 
 - **Name or handle:** [your name or handle]
 - **I am learning:** [one topic]

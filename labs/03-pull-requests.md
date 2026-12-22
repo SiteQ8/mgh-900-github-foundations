@@ -1,34 +1,34 @@
-# Lab 03 — Pull requests
+# Lab 3: Pull requests
 
-**Time:** 45–60 minutes  
-**Goal:** Turn a branch into a reviewable proposal.
+**Time:** 45 to 60 minutes  
+**Goal:** Turn a branch into a proposal that someone can review.
 
-## Scenario
+## The case
 
-A teammate needs to review your learner profile before it becomes part of the default branch. A pull request is the conversation and comparison around that proposed change.
+A teammate has to review your profile before it goes into the default branch. A pull request shows the change and holds the conversation about it.
 
-## Tasks
+## Steps
 
-1. Push or publish your branch if GitHub asks you to.
-2. Open a pull request from student/<your-name> into the default branch.
-3. Use the pull request template in this repository.
-4. In the description, include the change made, why it was made, how someone can verify it, and one question for the reviewer.
-5. Ask a partner to review the PR.
-6. Leave one useful review comment that is specific and kind.
-7. Respond to the comment or update the file if a change is appropriate.
-8. Merge the PR only after the reviewer is satisfied.
-9. Delete the feature branch after merging if it is no longer needed.
+1. Publish your branch if GitHub asks you to.
+2. Open a pull request from `student/<your-name>` into the default branch.
+3. Copy the text of `templates/pull_request_template.md` into the description.
+4. Say what changed, why, how someone can check it, and ask the reviewer one question.
+5. Ask a partner to review it.
+6. Leave one useful comment on your partner's pull request, specific and kind.
+7. Answer the comment you received, or change the file if the comment is right.
+8. Merge when the reviewer is satisfied.
+9. Delete the branch after the merge if you no longer need it.
 
-## Review prompts
+## Questions for the reviewer
 
 - Is the change easy to understand?
-- Does it match the stated purpose?
+- Does it do what the description says?
 - Is anything missing for the next contributor?
-- Are there accidental files, secrets, or unrelated edits?
+- Are there files, secrets or edits that got in by accident?
 
-## Success check
+## You are done when
 
-- [ ] PR title explains the change.
-- [ ] Description explains intent and verification.
-- [ ] At least one review comment is present.
-- [ ] The PR was merged or intentionally left open with a clear next step.
+- [ ] The title says what changed.
+- [ ] The description says why, and how to check it.
+- [ ] There is at least one review comment.
+- [ ] The pull request is merged, or left open on purpose with a clear next step.

@@ -1,28 +1,28 @@
-# Discussion prompts
+# Questions to talk over
 
-Use these during transitions, pair work, or the closing reflection.
+For the time between labs, for work in pairs, or for the end of the day.
 
-## Repository design
+## The repository
 
-- What should a stranger understand within 30 seconds of opening your repository?
-- Which information belongs in the README, and which belongs in an issue?
+- What should a stranger understand in the first 30 seconds?
+- What belongs in the README, and what belongs in an issue?
 - What is the smallest useful contribution a new learner could make?
 
 ## History and change
 
 - What makes two edits belong in the same commit?
 - When is a branch worth creating?
-- What makes a commit easy to undo or review?
+- What makes a commit easy to undo or to review?
 
-## Collaboration
+## Working together
 
-- What is the difference between asking for review and asking for permission?
-- Which review comment would help without prescribing an unnecessary rewrite?
-- What evidence should a PR include before it is merged?
+- How does asking for a review differ from asking for permission?
+- Which review comment helps without asking for a rewrite nobody needs?
+- What should a pull request show before it is merged?
 
 ## Planning and automation
 
-- What makes an issue actionable?
+- What makes an issue something you can act on?
 - Which status in a Project tells the truth about the work?
-- What should a workflow check automatically?
-- What decisions should never be delegated to a green checkmark?
+- What should a workflow check by itself?
+- Which decisions should a person make even when every check has passed?
