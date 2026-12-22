@@ -1,7 +1,159 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Student course hub for MGH-900: GitHub Foundations."><title>MGH-900 · GitHub Foundations</title><link rel="stylesheet" href="styles.css"></head>
-<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="container nav"><a class="brand" href="index.html"><span class="brand-mark">900</span><span>MGH-900 / GitHub Foundations</span></a><nav class="nav-links" aria-label="Primary navigation"><a aria-current="page" href="index.html">Home</a><a href="schedule.html">Schedule</a><a href="labs.html">Labs</a><a href="resources.html">Resources</a><a class="nav-cta" href="checklist.html">Start checklist</a></nav></div></header>
-<main id="main"><section class="hero"><div class="container hero-grid"><div><div class="eyebrow">Student course hub · September 10, 2026</div><h1>Ship your first confident change.</h1><p class="lede">Learn GitHub by using it: make a repository, create a branch, open a pull request, and leave with a workflow you can explain.</p><div class="hero-actions"><a class="button primary" href="labs.html">Start the labs →</a><a class="button secondary" href="https://github.com/SiteQ8/mgh-900-github-foundations/blob/main/learner-preflight.md">Prepare first</a></div><div class="stats"><div class="stat"><strong>4</strong><span>guided labs</span></div><div class="stat"><strong>1</strong><span>complete workflow</span></div><div class="stat"><strong>20m</strong><span>smallest useful win</span></div><div class="stat"><strong>0</strong><span>secrets committed</span></div></div></div><div class="hero-panel"><div class="micro-label">Your route</div><h2>Make intent visible.</h2><p>Every step leaves evidence behind, so you can see what changed and why it matters.</p><div class="path-list"><div class="path-item"><span class="path-dot">01</span><span><strong>Orient</strong><span>Give your repository a clear purpose.</span></span></div><div class="path-item"><span class="path-dot">02</span><span><strong>Change</strong><span>Work safely on a branch.</span></span></div><div class="path-item"><span class="path-dot">03</span><span><strong>Share</strong><span>Open and review a pull request.</span></span></div><div class="path-item"><span class="path-dot">04</span><span><strong>Operate</strong><span>Track work and read a check.</span></span></div></div></div></div></section>
-<section class="section"><div class="container"><div class="section-head"><div><div class="eyebrow">Start here</div><h2>Choose your next useful action.</h2></div><p>You do not need a large project. Choose one small, safe improvement and let the workflow teach you.</p></div><div class="resource-grid"><a class="resource-card" href="learner-preflight.md"><span class="resource-icon">01</span><h3>Prepare your account</h3><p>Check access, choose a project idea, and set your safety boundary.</p><span class="arrow">Open preflight →</span></a><a class="resource-card" href="labs.html#lab-1"><span class="resource-icon">02</span><h3>Make a repository</h3><p>Start with a README that tells another person what to do next.</p><span class="arrow">Start Lab 01 →</span></a><a class="resource-card" href="resources.html"><span class="resource-icon">03</span><h3>Keep the concepts close</h3><p>Use the glossary, cheat sheet, and stuck loop while you practice.</p><span class="arrow">Open resources →</span></a></div></div></section>
-<section class="section"><div class="container"><div class="eyebrow">The course route</div><h2>Four moves that compound.</h2><div class="grid grid-2"><a class="card card-link card-accent-blue" href="labs.html#lab-1"><span class="number">LAB 01 / ORIENT</span><h3>Make a repository explain itself.</h3><p>Purpose, README, ignored files, and a first useful commit.</p></a><a class="card card-link card-accent-mint" href="labs.html#lab-2"><span class="number">LAB 02 / CHANGE</span><h3>Work safely on a branch.</h3><p>Make a focused change without destabilizing the default branch.</p></a><a class="card card-link card-accent-yellow" href="labs.html#lab-3"><span class="number">LAB 03 / SHARE</span><h3>Turn change into a conversation.</h3><p>Open, review, improve, and merge a pull request.</p></a><a class="card card-link card-accent-coral" href="labs.html#lab-4"><span class="number">LAB 04 / OPERATE</span><h3>Plan and inspect automation.</h3><p>Connect issues, Projects, and an Actions validation check.</p></a></div></div></section>
-<section class="section"><div class="container student-note"><p><strong>When you are stuck:</strong> make the change smaller, read the current state, describe what you expected, and ask a specific question. The goal is not to click faster; it is to make the next decision clearer.</p></div></section></main><footer class="footer"><div class="container footer-inner"><span>MGH-900 · Student course hub</span><span><a href="checklist.html">Track your progress →</a></span></div></footer></body></html>
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MGH-900 | GitHub Foundations, a one day course</title>
+<meta name="description" content="The student site of MGH-900, a one day course on the basics of GitHub, with the plan of the day, four labs, a checklist, the commands and a glossary.">
+<meta name="author" content="Ali AlEnezi">
+<link rel="canonical" href="https://siteq8.github.io/mgh-900-github-foundations/">
+<link rel="icon" type="image/svg+xml" href="about/mark.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MGH-900 | GitHub Foundations, a one day course">
+<meta property="og:description" content="The student site of MGH-900, a one day course on the basics of GitHub, with the plan of the day, four labs, a checklist, the commands and a glossary.">
+<meta property="og:url" content="https://siteq8.github.io/mgh-900-github-foundations/">
+<meta property="og:image" content="https://siteq8.github.io/mgh-900-github-foundations/about/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="about/guide.css">
+</head>
+<body>
+<header class="band"><div class="w">
+  <div class="top">
+    <span class="home"><img src="about/mark.svg" width="42" height="42" alt=""><b>MGH-900</b></span>
+    <nav aria-label="Pages">
+      <a class="lnk" href="labs.html">Labs</a>
+      <a class="lnk" href="resources.html">Commands</a>
+      <a class="lnk" href="checklist.html">Checklist</a>
+      <a class="lnk sq-l" href="about/"><span data-l="ar" lang="ar">عن الدورة</span><span data-l="en" lang="en">About</span></a>
+      <button type="button" class="lnk sq-l" data-tour><span data-l="ar" lang="ar">جولة</span><span data-l="en" lang="en">Tour</span></button>
+    </nav>
+  </div>
+  <div class="intro">
+    <div>
+      <h1>Learn GitHub by using it</h1>
+      <p>The student site of MGH-900, GitHub Foundations, a one day course on 10&nbsp;September&nbsp;2026. You make a repository, change it on a branch, have the change reviewed, and read what an automatic check found.</p>
+      <div class="go">
+        <a class="btn" href="labs.html">Start with lab 1</a>
+        <a class="lnk" href="#before">What to do before the day</a>
+      </div>
+    </div>
+    <div class="leave">
+      <h2>At the end of the day you can point to</h2>
+      <ul>
+        <li>one commit with a clear message</li>
+        <li>one branch that is not the default branch</li>
+        <li>one pull request with a review comment</li>
+        <li>one issue with criteria that can be tested</li>
+        <li>one Project item in the right status</li>
+        <li>one Actions result you can explain</li>
+      </ul>
+    </div>
+  </div>
+</div></header>
+
+<main class="w">
+  <section id="day">
+    <h2>The day</h2>
+    <p class="say">The line on the left is the history of your repository. A branch leaves it in lab 2 and comes back when the pull request is merged in lab 3.</p>
+    <div class="graph-h" aria-hidden="true"><span>What you do</span><span>What you leave with</span></div>
+    <ol class="graph">
+      <li><div class="g"><i class="main from"></i><b class="on"></b></div>
+        <div><h3>Opening</h3><p>What GitHub is for, and a small idea to work on.</p></div>
+        <p class="get">A project idea</p></li>
+      <li><div class="g"><i class="main"></i><b class="on"></b></div>
+        <div><h3><a href="labs.html#lab-1">Lab 1: Repository basics</a></h3><p>Make a repository that explains itself.</p></div>
+        <p class="get">A repository with a clear purpose</p></li>
+      <li><div class="g"><i class="main"></i><svg width="64" height="36" aria-hidden="true"><path d="M11 0C11 22 45 12 45 36"/></svg><i class="side from"></i><b class="off"></b></div>
+        <div><h3><a href="labs.html#lab-2">Lab 2: Commits and branches</a></h3><p>Change one file on a branch, while the default branch stays as it was.</p></div>
+        <p class="get">One change on a branch</p></li>
+      <li><div class="g"><i class="main"></i><i class="side"></i></div>
+        <div><h3>Break</h3><p>Rest, and find a partner for the review.</p></div>
+        <p class="get">Someone to review your work</p></li>
+      <li><div class="g"><i class="main"></i><i class="side to"></i><b class="off"></b><svg class="back" width="64" height="48" aria-hidden="true"><path d="M45 0C45 28 11 20 11 48"/></svg><b class="on low"></b></div>
+        <div><h3><a href="labs.html#lab-3">Lab 3: Pull requests</a></h3><p>Propose the change, have it reviewed, then merge it.</p></div>
+        <p class="get">A reviewed pull request</p></li>
+      <li><div class="g"><i class="main"></i><b class="on"></b></div>
+        <div><h3><a href="labs.html#lab-4">Lab 4: Issues, Projects and Actions</a></h3><p>Write an issue, put it on a board, and read a workflow.</p></div>
+        <p class="get">Planned work, and a check you have read</p></li>
+      <li><div class="g"><i class="main to"></i><b class="on"></b></div>
+        <div><h3><a href="https://github.com/SiteQ8/mgh-900-github-foundations/blob/main/challenge.md">Final challenge</a></h3><p>All of it once more, around one small improvement.</p></div>
+        <p class="get">The whole workflow, done once on your own</p></li>
+    </ol>
+  </section>
+
+  <section id="before" class="pair">
+    <h2>Before the day</h2>
+    <div>
+      <ul class="plain">
+        <li>Sign in to a GitHub account you can practise with.</li>
+        <li>Think of a small project idea that has nothing private in it.</li>
+        <li>Choose how you will work: the web editor, GitHub Desktop or Git on your computer. All three are fine.</li>
+        <li>Keep passwords, API keys, customer data and confidential files out of the exercises.</li>
+      </ul>
+      <p><a href="https://github.com/SiteQ8/mgh-900-github-foundations/blob/main/learner-preflight.md">The preparation sheet</a> goes through these one by one.</p>
+    </div>
+  </section>
+
+  <section id="stuck" class="pair">
+    <h2>When you are stuck</h2>
+    <div>
+      <p>Check which branch, file or pull request you are looking at. Make the change smaller. Say what you expected and what happened instead, then ask one specific question.</p>
+    </div>
+  </section>
+
+  <section id="early" class="pair">
+    <h2>If you finish early</h2>
+    <div>
+      <ul class="plain">
+        <li>Improve your README until a new contributor can take the first step without asking you.</li>
+        <li>Rewrite an issue so that every acceptance criterion can be tested.</li>
+        <li>Explain to someone how Git, GitHub, a branch and a pull request differ.</li>
+        <li>Do the final challenge in a second practice repository.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot"><div class="w">
+  <p>Course material by Ali AlEnezi. It does not represent GitHub, and GitHub is a trademark of GitHub, Inc.</p>
+  <nav aria-label="Links">
+    <a class="sq-l" href="about/"><span data-l="ar" lang="ar">عن الدورة</span><span data-l="en" lang="en">About</span></a>
+    <a href="https://github.com/SiteQ8/mgh-900-github-foundations">The repository</a>
+  </nav>
+</div></footer>
+<!-- guide -->
+<dialog class="sq sq-notice" id="sq-notice" aria-labelledby="sq-nh" aria-describedby="sq-np">
+  <div class="sq-in">
+    <img src="about/mark.svg" width="52" height="52" alt="">
+    <h2 id="sq-nh"><span data-l="ar" lang="ar" dir="rtl">تنويه</span><span data-l="en" lang="en" dir="ltr">Disclaimer</span></h2>
+    <p id="sq-np"><span data-l="ar" lang="ar" dir="rtl">هذه مادة دورة مستقلة أعدها علي العنزي ولا تمثل GitHub، والتمارين تنفذها في مستودع خاص بك، فلا تضع فيه كلمات مرور ولا مفاتيح ولا ملفات من عملك، لأن المستودع العام يستطيع أي أحد أن يقرأه.</span><span data-l="en" lang="en" dir="ltr">This is independent course material by Ali AlEnezi and it does not represent GitHub. You do the exercises in a repository of your own, so keep passwords, keys and work files out of it, because anyone can read a public repository.</span></p>
+    <div class="sq-go">
+      <button type="button" class="sq-btn" data-enter autofocus><span data-l="ar" lang="ar" dir="rtl">ابدأ الاستخدام</span><span data-l="en" lang="en" dir="ltr">Continue</span></button>
+      <button type="button" class="sq-text" data-tour><span data-l="ar" lang="ar" dir="rtl">جولة في الأداة</span><span data-l="en" lang="en" dir="ltr">Take the tour</span></button>
+      <button type="button" class="sq-text" data-sq-lang><span data-l="ar" lang="ar" dir="rtl">English</span><span data-l="en" lang="en" dir="ltr">العربية</span></button>
+    </div>
+  </div>
+</dialog>
+<dialog class="sq sq-tour" id="sq-tour" aria-label="جولة في الأداة | A tour of the tool">
+  <div class="sq-ring" aria-hidden="true"></div>
+  <div class="sq-card">
+    <p class="sq-n"></p>
+    <div aria-live="polite">
+      <div class="sq-step" data-at="#day .graph" hidden><h2><span data-l="ar" lang="ar" dir="rtl">خطة اليوم</span><span data-l="en" lang="en" dir="ltr">The day</span></h2><p><span data-l="ar" lang="ar" dir="rtl">أجزاء اليوم بالترتيب، والخط بجانبها هو تاريخ مستودعك، يخرج منه فرع في المختبر الثاني ويعود في الثالث.</span><span data-l="en" lang="en" dir="ltr">The parts of the day in order. The line beside them is the history of your repository, with a branch that leaves in lab 2 and returns in lab 3.</span></p></div>
+      <div class="sq-step" data-at=".top nav a[href=&quot;labs.html&quot;]" hidden><h2><span data-l="ar" lang="ar" dir="rtl">المختبرات</span><span data-l="en" lang="en" dir="ltr">The labs</span></h2><p><span data-l="ar" lang="ar" dir="rtl">أربعة مختبرات، ومع كل منها قائمة تعرف بها أنك انتهيت.</span><span data-l="en" lang="en" dir="ltr">Four labs, each with a list that tells you when you are done.</span></p></div>
+      <div class="sq-step" data-at=".top nav a[href=&quot;resources.html&quot;]" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الأوامر والمصطلحات</span><span data-l="en" lang="en" dir="ltr">Commands and words</span></h2><p><span data-l="ar" lang="ar" dir="rtl">أوامر Git ومعاني المصطلحات في صفحة واحدة تبقيها أمامك وأنت تعمل.</span><span data-l="en" lang="en" dir="ltr">The Git commands and the vocabulary on one page to keep beside you.</span></p></div>
+      <div class="sq-step" data-at=".top nav a[href=&quot;checklist.html&quot;]" hidden><h2><span data-l="ar" lang="ar" dir="rtl">قائمة التحقق</span><span data-l="en" lang="en" dir="ltr">The checklist</span></h2><p><span data-l="ar" lang="ar" dir="rtl">علم على ما أنجزته في المتصفح أو اطبع القائمة قبل اليوم.</span><span data-l="en" lang="en" dir="ltr">Tick what you finish in the browser, or print it before the day.</span></p></div>
+      <div class="sq-step" data-at="#before" hidden><h2><span data-l="ar" lang="ar" dir="rtl">قبل اليوم</span><span data-l="en" lang="en" dir="ltr">Before the day</span></h2><p><span data-l="ar" lang="ar" dir="rtl">أربعة أشياء تجهزها قبل أن تأتي.</span><span data-l="en" lang="en" dir="ltr">Four things to have ready before you come.</span></p></div>
+    </div>
+    <div class="sq-go">
+      <button type="button" class="sq-btn" data-next><span class="more"><span data-l="ar" lang="ar" dir="rtl">التالي</span><span data-l="en" lang="en" dir="ltr">Next</span></span><span class="last"><span data-l="ar" lang="ar" dir="rtl">إنهاء</span><span data-l="en" lang="en" dir="ltr">Done</span></span></button>
+      <button type="button" class="sq-text" data-back><span data-l="ar" lang="ar" dir="rtl">السابق</span><span data-l="en" lang="en" dir="ltr">Back</span></button>
+      <button type="button" class="sq-text" data-end><span data-l="ar" lang="ar" dir="rtl">إنهاء الجولة</span><span data-l="en" lang="en" dir="ltr">End the tour</span></button>
+    </div>
+  </div>
+</dialog>
+<script src="about/guide.js" data-key="mgh-900-github-foundations-notice" defer></script>
+<!-- /guide -->
+</body>
+</html>
