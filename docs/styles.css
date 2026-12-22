@@ -14,12 +14,14 @@ html,body{overflow-x:clip}
 html{background:var(--paper);-webkit-text-size-adjust:100%}
 body{margin:0;color:var(--ink);font:400 1rem/1.65 var(--font);font-variant-numeric:tabular-nums}
 h1,h2,h3,p,ul,ol,dl,dd{margin:0}
+p,li,dd,label{text-wrap:pretty}
 ul,ol{padding:0;list-style:none}
 button,input{font:inherit;color:inherit}
 button{cursor:pointer}
 a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.28em}
 :focus-visible{outline:3px solid var(--link);outline-offset:2px}
 code{padding:1px 6px;border-radius:4px;background:var(--tint);font:400 .9375em/1.5 var(--mono);overflow-wrap:anywhere}
+.two td:last-child code{white-space:nowrap}
 .w{width:min(1160px,100% - 2*var(--gap));margin-inline:auto}
 
 .band{background:var(--band);color:#fff}

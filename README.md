@@ -9,7 +9,7 @@
 
 # MGH-900
 
-The student workspace of MGH-900, GitHub Foundations, a one day course on 10 September 2026. You learn GitHub by using it: you make a repository, change it on a branch, have the change reviewed in a pull request, plan work with an issue and a Project, and read the result of a GitHub Actions workflow.
+The student workspace of MGH-900, GitHub Foundations, a one-day course on 10 September 2026. You learn GitHub by using it: you make a repository, change it on a branch, have the change reviewed in a pull request, plan work with an issue and a Project, and read the result of a GitHub Actions workflow.
 
 The site of the course is https://siteq8.github.io/mgh-900-github-foundations/.
 
@@ -71,7 +71,7 @@ MGH-900 is by [Ali AlEnezi](https://3li.info), a senior security architect in Ku
 Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The book says what a repository should have, review and checks included, and here a student does it by hand. Where students stumble shows what the chapter on application security should explain better. It adds:
 
 - Why deleting a leaked key from a repository is not enough, and what to do first (chapter 9, Application Security and Open Banking)
-- A pull request, a review and an automatic check step by step, the base of any delivery pipeline (chapter 9, Application Security and Open Banking)
+- A pull request, a review and an automatic check in their order, the base of any delivery pipeline (chapter 9, Application Security and Open Banking)
 - Four short labs that leave a student with a first repository (chapter 21, People, Culture and Workforce)
 
 The [About page](https://siteq8.github.io/mgh-900-github-foundations/about/) shows where each of these lands in the book.
@@ -90,10 +90,10 @@ The [About page](https://siteq8.github.io/mgh-900-github-foundations/about/) sho
 
 تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
-يذكر الكتاب ما ينبغي أن يكون في المستودع من مراجعة وفحص، وهنا ينفذه الطالب بيده، فما يتعثر فيه الطلاب يدل على ما يحتاج شرحا أوضح في فصل أمن التطبيقات.
+يذكر الكتاب ما ينبغي أن يكون في المستودع من مراجعة وفحص، وهنا ينفذه الطالب بيده، فما يتعثر فيه الطلاب يدل على ما يحتاج إلى شرح أوضح في فصل أمن التطبيقات.
 
 - لماذا لا يكفي حذف كلمة مرور رفعت إلى مستودع، وما الذي تفعله أولا (الفصل 9، أمن التطبيقات والتطوير الآمن)
-- طلب الدمج والمراجعة والفحص التلقائي خطوة خطوة، وعليها يقوم خط التسليم (الفصل 9، أمن التطبيقات والتطوير الآمن)
+- طلب الدمج والمراجعة والفحص التلقائي بترتيبها، وعليها يقوم خط التسليم (الفصل 9، أمن التطبيقات والتطوير الآمن)
 - أربعة مختبرات قصيرة يخرج منها الطالب بأول مستودع له (الفصل 19، المسيرة المهنية في أمن المعلومات)
 
 في [صفحة عن الأداة](https://siteq8.github.io/mgh-900-github-foundations/about/ar/) موضع كل إضافة من فصول الكتاب.

@@ -7,7 +7,7 @@
 
 Create an issue for an improvement to your practice project. Give it a short and specific title, what happens now, what should happen instead, and acceptance criteria written as checkboxes. Add a label or a milestone if your project uses them.
 
-A title such as `Fix stuff` helps nobody. `Add a getting started example for first time contributors` tells the reader what to do.
+A title such as `Fix stuff` helps nobody. `Add a getting started example for first-time contributors` tells the reader what to do.
 
 ## Part B: The issue on a board
 

@@ -43,5 +43,5 @@ These do not:
 
 - Look at what is staged before you commit.
 - Never paste a password or an API key into a repository.
-- Use made up samples in place of real customer data.
+- Use made-up samples in place of real customer data.
 - If a secret gets out, revoke or change it at once.
