@@ -1,19 +1,14 @@
-<!-- logo -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/about/logo-dark.svg">
-    <img src="docs/about/logo.svg" height="84" alt="MGH-900">
-  </picture>
-</p>
-<!-- /logo -->
+# <img src="docs/about/mark.svg" width="36" height="36" alt="" align="center"> MGH-900
 
-# MGH-900
+<!-- film -->
+![Ten seconds of lab 2: a branch is made, one commit goes into it, the default branch is seen unchanged, and the three conditions of the lab are ticked](docs/about/flow.gif)
+
+The materials of a one-day GitHub course.
+
+**[Open it](https://siteq8.github.io/mgh-900-github-foundations/)** | [How it works](https://siteq8.github.io/mgh-900-github-foundations/about/) | [بالعربية](#بالعربية)
+<!-- /film -->
 
 The student workspace of MGH-900, GitHub Foundations, a one-day course on 10 September 2026. You learn GitHub by using it: you make a repository, change it on a branch, have the change reviewed in a pull request, plan work with an issue and a Project, and read the result of a GitHub Actions workflow.
-
-The site of the course is https://siteq8.github.io/mgh-900-github-foundations/.
-
-![The front page of the course site](docs/about/shot-en.webp)
 
 ## The day
 
@@ -62,41 +57,31 @@ The [preparation sheet](learner-preflight.md) goes through these one by one.
 Deleting the file is not enough, because the history keeps it. Revoke or change the secret at once, then ask for help.
 
 <!-- about -->
-## The author and the book
+## In my textbook
 
-<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
+<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="280" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
-MGH-900 is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
+Chapter 9 of my textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/), has the pull request, the review and the automatic check in this order, because every delivery pipeline stands on them. It also explains why deleting a leaked password is not enough. Chapter 21 sends newcomers to the four labs.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The book says what a repository should have, review and checks included, and here a student does it by hand. Where students stumble shows what the chapter on application security should explain better. It adds:
-
-- Why deleting a leaked key from a repository is not enough, and what to do first (chapter 9, Application Security and Open Banking)
-- A pull request, a review and an automatic check in their order, the base of any delivery pipeline (chapter 9, Application Security and Open Banking)
-- Four short labs that leave a student with a first repository (chapter 21, People, Culture and Workforce)
-
-The [About page](https://siteq8.github.io/mgh-900-github-foundations/about/) shows where each of these lands in the book.
+MGH-900 is the work of [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. [My other tools](https://github.3li.info/)
 
 <br clear="both">
 
 <div dir="rtl">
 
-## عن الأداة والكتاب
+## بالعربية
 
-<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
+<!-- film-ar -->
+مواد دورة GitHub في يوم واحد.
 
-موقع طلاب دورة MGH-900 في أساسيات GitHub، وفيه خطة اليوم وأربعة مختبرات وقائمة تحقق وأوامر Git ومعاني المصطلحات.
+**[افتحها](https://siteq8.github.io/mgh-900-github-foundations/)** | [شرحها](https://siteq8.github.io/mgh-900-github-foundations/about/ar/)
+<!-- /film-ar -->
 
-الأداة من إعداد [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
+<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="280" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
 
-تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
+في الفصل التاسع من كتابي [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/) طلب الدمج ثم المراجعة ثم الفحص الآلي بهذا الترتيب لأن خط التسليم كله يقوم عليها، وفيه لماذا لا يكفي حذف كلمة مرور وصلت إلى المستودع، ويدل الفصل التاسع عشر من يبدأ في المجال على المختبرات الأربعة.
 
-يذكر الكتاب ما ينبغي أن يكون في المستودع من مراجعة وفحص، وهنا ينفذه الطالب بيده، فما يتعثر فيه الطلاب يدل على ما يحتاج إلى شرح أوضح في فصل أمن التطبيقات.
-
-- لماذا لا يكفي حذف كلمة مرور رفعت إلى مستودع، وما الذي تفعله أولا (الفصل 9، أمن التطبيقات والتطوير الآمن)
-- طلب الدمج والمراجعة والفحص التلقائي بترتيبها، وعليها يقوم خط التسليم (الفصل 9، أمن التطبيقات والتطوير الآمن)
-- أربعة مختبرات قصيرة يخرج منها الطالب بأول مستودع له (الفصل 19، المسيرة المهنية في أمن المعلومات)
-
-في [صفحة عن الأداة](https://siteq8.github.io/mgh-900-github-foundations/about/ar/) موضع كل إضافة من فصول الكتاب.
+&rlm;MGH-900 من عمل [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت، و[هذه بقية أدواتي](https://github.3li.info/ar/).
 
 <br clear="both">
 

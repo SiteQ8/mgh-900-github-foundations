@@ -1,82 +1,52 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
+<!-- head -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
-<title>About MGH-900</title>
-<meta name="description" content="The student site of MGH-900, a one-day course on the basics of GitHub, with the plan of the day, four labs, a checklist, the Git commands and a glossary.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>MGH-900 | The basics of GitHub in one day</title>
+<meta name="description" content="The materials of a one-day GitHub course.">
 <meta name="author" content="Ali AlEnezi">
 <link rel="canonical" href="https://siteq8.github.io/mgh-900-github-foundations/about/">
-<link rel="alternate" hreflang="en" href="https://siteq8.github.io/mgh-900-github-foundations/about/">
 <link rel="alternate" hreflang="ar" href="https://siteq8.github.io/mgh-900-github-foundations/about/ar/">
+<link rel="alternate" hreflang="en" href="https://siteq8.github.io/mgh-900-github-foundations/about/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="About MGH-900">
-<meta property="og:description" content="The student site of MGH-900, a one-day course on the basics of GitHub, with the plan of the day, four labs, a checklist, the Git commands and a glossary.">
+<meta property="og:title" content="MGH-900 | The basics of GitHub in one day">
+<meta property="og:description" content="The materials of a one-day GitHub course.">
 <meta property="og:url" content="https://siteq8.github.io/mgh-900-github-foundations/about/">
-<meta property="og:image" content="https://siteq8.github.io/mgh-900-github-foundations/about/share.jpg">
+<meta property="og:image" content="https://siteq8.github.io/mgh-900-github-foundations/about/share-en.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f6f7f5">
 <link rel="icon" type="image/svg+xml" href="mark.svg">
-<link rel="stylesheet" href="about.css">
+<link rel="stylesheet" href="page.css">
+<script src="film.js" defer></script>
+<!-- /head -->
 </head>
-<body>
-<a class="skip" href="#main">Skip to the content</a>
-<header class="top">
-  <div class="wrap">
-    <a class="mark" href="../"><img src="mark.svg" width="44" height="44" alt=""><span>MGH-900</span></a>
-    <div class="ends">
-      <a class="lang" href="ar/" lang="ar" hreflang="ar">العربية</a>
-      <a class="open" href="../">Open the tool</a>
-    </div>
-  </div>
-</header>
-<main id="main">
-  <section class="head">
-    <div class="wrap">
-      <div class="say">
-        <h1>About <span class="name">MGH-900</span></h1>
-        <p class="lead">The student site of MGH-900, a one-day course on the basics of GitHub, with the plan of the day, four labs, a checklist, the Git commands and a glossary.</p>
-        <p class="lead">Its information is used to update Ali AlEnezi’s textbook, Cybersecurity in the Gulf.</p>
-        <p class="actions"><a class="btn" href="https://cyberingulf.3li.info/">The book’s website</a> <a class="textlink" href="https://gulfcyber.3li.info/">His Arabic reference book</a></p>
-      </div>
-      <div class="stage">
-        <a class="screen" href="../" tabindex="-1" aria-hidden="true"><img src="shot-en.webp" width="1200" height="750" alt=""></a>
-        <a class="books" href="https://cyberingulf.3li.info/"><img src="books-en.webp" width="800" height="674" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
-      </div>
-    </div>
-  </section>
-  <section class="who" aria-labelledby="author">
-    <div class="wrap">
-      <div class="who-head">
-        <img class="who-face" src="author.webp" width="440" height="440" alt="Ali AlEnezi" loading="lazy">
-        <h2 id="author">Ali AlEnezi</h2>
-        <p>Senior security architect in Kuwait</p>
-        <p><a href="https://3li.info" rel="author" dir="ltr">3li.info</a></p>
-      </div>
-      <dl class="who-facts"><div><dt>Security architecture</dt><dd>Leads security architecture at one of the largest financial institutions in Kuwait.</dd></div><div><dt>Committees</dt><dd>Chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.</dd></div><div><dt>Board</dt><dd>A former board member of one of the largest information technology companies in Kuwait.</dd></div><div><dt>Education</dt><dd>Two master’s degrees from Kuwait University, in information technology and in library and information science.</dd></div><div><dt>Research</dt><dd><a href="https://www.researchgate.net/publication/384449388">Published papers on applying security controls in Kuwait.</a></dd></div><div><dt>Tools</dt><dd><a href="https://github.com/SiteQ8">Cybersecurity tools for the Arabian Gulf, with their code on GitHub.</a></dd></div></dl>
-    </div>
-  </section>
-  <section class="adds" aria-labelledby="adds">
-    <div class="wrap">
-      <div class="adds-head"><h2 id="adds">What the tool adds to the book</h2><p>The book says what a repository should have, review and checks included, and here a student does it by hand. Where students stumble shows what the chapter on application security should explain better.</p></div>
-      <div class="flow">
-      <p class="flow-h"><a href="https://cyberingulf.3li.info/">Cybersecurity in the Gulf</a></p>
-      <ul class="flow-adds"><li>Why deleting a leaked key from a repository is not enough, and what to do first</li><li>A pull request, a review and an automatic check in their order, the base of any delivery pipeline</li><li>Four short labs that leave a student with a first repository</li></ul>
-      <svg class="flow-lines" viewBox="0 0 100 23" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 3.83C48 3.83 52 8.5 100 8.5"/><path d="M0 11.50C48 11.50 52 8.5 100 8.5"/><path d="M0 19.17C48 19.17 52 20.5 100 20.5"/></svg>
-      <ol class="flow-toc n23"><li><span class="n">1</span> <span class="t">The Gulf as a Cyber Theatre</span></li><li><span class="n">2</span> <span class="t">Threat Actors and Landmark Incidents</span></li><li><span class="n">3</span> <span class="t">National Cybersecurity Governance</span></li><li><span class="n">4</span> <span class="t">Laws, Regulations, and Standards</span></li><li><span class="n">5</span> <span class="t">Principles of Security Engineering and Risk</span></li><li><span class="n">6</span> <span class="t">Identity, Access and National Digital Identity</span></li><li><span class="n">7</span> <span class="t">Cryptography and Trust Infrastructure</span></li><li><span class="n">8</span> <span class="t">Network and Cloud Security, Residency and Sovereignty</span></li><li class="on"><span class="n">9</span> <span class="t">Application Security and Open Banking</span><ul class="own"><li>Why deleting a leaked key from a repository is not enough, and what to do first</li><li>A pull request, a review and an automatic check in their order, the base of any delivery pipeline</li></ul></li><li><span class="n">10</span> <span class="t">Data Protection and Privacy Engineering</span></li><li><span class="n">11</span> <span class="t">Security Architecture in Practice</span></li><li><span class="n">12</span> <span class="t">Zero Trust Architecture</span></li><li><span class="n">13</span> <span class="t">Post Quantum Migration</span></li><li><span class="n">14</span> <span class="t">Critical Infrastructure and Operational Technology</span></li><li><span class="n">15</span> <span class="t">Telecommunications and Digital Infrastructure</span></li><li><span class="n">16</span> <span class="t">Healthcare Security</span></li><li><span class="n">17</span> <span class="t">Financial Services Security</span></li><li><span class="n">18</span> <span class="t">Government, Smart Cities and Digital Services</span></li><li><span class="n">19</span> <span class="t">Security Operations, Threat Intelligence and Incident Response</span></li><li><span class="n">20</span> <span class="t">Offensive Security and Assurance</span></li><li class="on"><span class="n">21</span> <span class="t">People, Culture and Workforce</span><ul class="own"><li>Four short labs that leave a student with a first repository</li></ul></li><li><span class="n">22</span> <span class="t">Emerging Technologies</span></li><li><span class="n">23</span> <span class="t">Cyber Resilience and National Strategy</span></li></ol>
-    </div>
-    </div>
-  </section>
+<body class="f-guide">
+<a class="skip" href="#day">Skip to the drawing of the day</a>
+<header class="bar"><div class="wrap"><a class="who" href="https://github.3li.info/">Tools by Ali AlEnezi</a><nav><a class="code" href="https://github.com/SiteQ8/mgh-900-github-foundations">Code</a><a href="ar/" lang="ar" hreflang="ar">العربية</a><a class="go" href="../">Open the course</a></nav></div></header>
+<main>
+  <div class="hero wrap"><h1 dir="ltr">MGH-900</h1><p class="ask">A one-day course for people who have not used GitHub before. In four labs you make a repository, change it on a branch, have the change reviewed and merge it. A browser is enough.</p><figure class="film"><video src="flow.mp4" poster="flow.jpg" data-phone="flow-phone" width="1600" height="928" loop muted playsinline preload="metadata" aria-label="Ten seconds of lab 2: a branch is made, one commit goes into it, the default branch is seen unchanged, and the three conditions of the lab are ticked"></video><button type="button" hidden></button><figcaption>Lab 2 beside a practice repository. Each command meets one of the three conditions of the lab. The commands were really run, the student is invented.</figcaption></figure></div>
+  <section class="s wrap" id="day"><h2>The whole day in the history of one repository</h2><p>Lab 1 leaves two commits on <code>main</code>. Lab 2 takes a branch from it. Lab 3 has the branch reviewed and brings it back. After that you go round once more on your own, now with a written issue and an automatic check.</p><figure class="fig"><svg viewBox="0 0 1180 470" class="d desk graph" role="img" aria-label="The history of the repository through the day, from the first commit to the merge, and then the same round again"><rect class="most" x="0" y="0" width="182.8" height="7"/><rect class="least" x="0" y="0" width="141.6" height="7"/><text x="0" y="38" class="h">Lab 1: Repository</text><text x="0" y="62" class="t2">30 to 40 minutes</text><rect class="most" x="188.8" y="0" width="206.4" height="7"/><rect class="least" x="188.8" y="0" width="165.2" height="7"/><text x="188.8" y="38" class="h">Lab 2: Branch</text><text x="188.8" y="62" class="t2">35 to 45 minutes</text><path class="hair" d="M185.8 90L185.8 470"/><rect class="most" x="401.2" y="0" width="277.2" height="7"/><rect class="least" x="401.2" y="0" width="212.4" height="7"/><text x="401.2" y="38" class="h">Lab 3: Pull request</text><text x="401.2" y="62" class="t2">45 to 60 minutes</text><path class="hair" d="M398.2 90L398.2 470"/><rect class="most" x="684.4" y="0" width="277.2" height="7"/><rect class="least" x="684.4" y="0" width="212.4" height="7"/><text x="684.4" y="38" class="h">Lab 4: Issues and checks</text><text x="684.4" y="62" class="t2">45 to 60 minutes</text><path class="hair" d="M681.4 90L681.4 470"/><rect class="most" x="967.6" y="0" width="206.4" height="7"/><rect class="least" x="967.6" y="0" width="141.6" height="7"/><text x="967.6" y="38" class="h">Final challenge</text><text x="967.6" y="62" class="t2">30 to 45 minutes</text><path class="hair" d="M964.6 90L964.6 470"/><path class="run" d="M40 330L642 330"/><path class="run later" d="M642 330L1168 330"/><path class="run side" d="M134 330L207 330L207 200L642 200L642 330"/><text x="40" y="310" class="mono h ltr">main</text><text x="219" y="226" class="mono side ltr">student/noura</text><circle class="cm" cx="40" cy="330" r="7.5"/><circle class="cm" cx="134" cy="330" r="7.5"/><circle class="cm side" cx="276" cy="200" r="7.5"/><rect class="gh" x="426.5" y="192.5" width="15" height="15"/><circle class="cm side" cx="520" cy="200" r="7.5"/><circle class="cm" cx="642" cy="330" r="7.5"/><path class="hair" d="M40 339L40 418"/><text x="40" y="436" class="mono h ltr">6c08acf</text><text x="40" y="457" class="mono ltr">Add a README and a .gitignore</text><text x="134" y="364" class="mono h ltr">d652e45</text><text x="134" y="385" class="mono ltr">Add the first book</text><text x="268" y="158" class="mono h ltr">36290ab</text><text x="268" y="179" class="mono ltr">Add learner profile</text><text x="512" y="158" class="mono h ltr">42d0783</text><text x="512" y="179" class="mono ltr">Name the project to improve</text><text x="642" y="364" class="mono h ltr">11f291d</text><text x="642" y="385" class="mono ltr">Merge branch &#x27;student/noura&#x27;</text><text x="434" y="232" class="h over" text-anchor="middle">pull request</text><text x="434" y="254" class="t2 over" text-anchor="middle">a partner reviews it</text><path class="run side later" d="M718 330L718 200L930 200L930 330"/><rect class="gh" x="710.5" y="257.5" width="15" height="15"/><circle class="cm open" cx="771" cy="200" r="7.5"/><rect class="gh" x="816.5" y="192.5" width="15" height="15"/><rect class="gh" x="869.5" y="192.5" width="15" height="15"/><circle class="cm open" cx="930" cy="330" r="7.5"/><text x="736" y="270" class="h">issue</text><text x="877" y="180" class="h" text-anchor="middle">automatic check</text><path class="run side later" d="M1000 330L1000 200L1146 200L1146 330"/><rect class="gh" x="992.5" y="257.5" width="15" height="15"/><circle class="cm open" cx="1036.5" cy="200" r="7.5"/><rect class="gh" x="1065.5" y="192.5" width="15" height="15"/><rect class="gh" x="1102" y="192.5" width="15" height="15"/><circle class="cm open" cx="1146" cy="330" r="7.5"/><text x="1073" y="261" class="h" text-anchor="middle">all of it</text><text x="1073" y="283" class="h" text-anchor="middle">once more</text></svg><svg viewBox="0 0 360 1062" class="d phone graph" role="img" aria-label="The history of the repository through the day, from the first commit to the merge, and then the same round again"><text x="86" y="18" class="h">Lab 1: Repository</text><text x="86" y="41" class="t2">30 to 40 minutes</text><path class="hair" d="M86 182L360 182"/><text x="86" y="214" class="h">Lab 2: Branch</text><text x="86" y="237" class="t2">35 to 45 minutes</text><path class="hair" d="M86 322L360 322"/><text x="86" y="354" class="h">Lab 3: Pull request</text><text x="86" y="377" class="t2">45 to 60 minutes</text><path class="hair" d="M86 580L360 580"/><text x="86" y="612" class="h">Lab 4: Issues and checks</text><text x="86" y="635" class="t2">45 to 60 minutes</text><path class="hair" d="M86 816L360 816"/><text x="86" y="848" class="h">Final challenge</text><text x="86" y="871" class="t2">30 to 45 minutes</text><path class="run" d="M14 84L14 536"/><path class="run later" d="M14 536L14 1052"/><path class="run side" d="M14 142L14 168L58 168L58 512L14 512L14 536"/><circle class="cm" cx="14" cy="84" r="7.5"/><circle class="cm" cx="14" cy="142" r="7.5"/><circle class="cm side" cx="58" cy="270" r="7.5"/><rect class="gh" x="50.5" y="404.5" width="15" height="15"/><circle class="cm side" cx="58" cy="466" r="7.5"/><circle class="cm" cx="14" cy="536" r="7.5"/><text x="86" y="81" class="mono h ltr">6c08acf</text><text x="86" y="101" class="mono ltr">Add a README and a .gitignore</text><text x="86" y="139" class="mono h ltr">d652e45</text><text x="86" y="159" class="mono ltr">Add the first book</text><text x="86" y="267" class="mono h ltr">36290ab</text><text x="86" y="287" class="mono ltr">Add learner profile</text><text x="86" y="417" class="h">pull request, a partner reviews it</text><text x="86" y="463" class="mono h ltr">42d0783</text><text x="86" y="483" class="mono ltr">Name the project to improve</text><text x="86" y="531" class="mono h ltr">11f291d</text><text x="86" y="551" class="mono ltr">Merge branch &#x27;student/noura&#x27;</text><path class="run side later" d="M14 668L58 668L58 780L14 780"/><rect class="gh" x="50.5" y="660.5" width="15" height="15"/><circle class="cm open" cx="58" cy="706" r="7.5"/><rect class="gh" x="50.5" y="735.5" width="15" height="15"/><rect class="gh" x="50.5" y="772.5" width="15" height="15"/><circle class="cm open" cx="14" cy="780" r="7.5"/><text x="86" y="674" class="h">issue</text><text x="86" y="786" class="h">automatic check</text><path class="run side later" d="M14 904L58 904L58 1016L14 1016"/><rect class="gh" x="50.5" y="896.5" width="15" height="15"/><circle class="cm open" cx="58" cy="942" r="7.5"/><rect class="gh" x="50.5" y="971.5" width="15" height="15"/><rect class="gh" x="50.5" y="1008.5" width="15" height="15"/><circle class="cm open" cx="14" cy="1016" r="7.5"/><text x="86" y="966" class="h">all of it once more</text></svg><figcaption><p>A circle is a commit. A square is what GitHub adds: an issue, a pull request, a check. The solid lines are the real history of a practice repository, the dashed ones are yours to add.</p><p class="key2">Each part is as wide as the longest time it takes. Together they need three to four hours.</p></figcaption></figure></section>
+  <section class="s wrap"><h2>Noura’s branch from beginning to end</h2><p>This is what git printed in labs 2 and 3. On the GitHub site the same steps are buttons.</p><div class="steps"><ol class="lines"><li><pre><b>$ git switch -c student/noura</b>
+Switched to a new branch &#x27;student/noura&#x27;</pre><p>The branch begins at the last commit on <code>main</code>, and its name says whose it is.</p></li><li><pre><b>$ git commit -m &quot;Add learner profile&quot;</b>
+ 1 file changed, 8 insertions(+)</pre><p>The commit holds one change, and its message starts with a verb.</p></li><li><pre><b>$ git show main:profile.md</b>
+fatal: path &#x27;profile.md&#x27; does not exist in &#x27;main&#x27;</pre><p>This error is what you want to see. The file is on the branch alone and <code>main</code> has not changed.</p></li><li><pre><b>$ git diff -U0 --word-diff=plain profile.md | tail -1</b>
+- **A project I would like to improve:** the [-one I started last month-]{+reading list in this repository+}</pre><p>The reviewer asked which project she meant. She changed a few words in one line and committed them to the same branch.</p></li><li><pre><b>$ git merge --no-ff student/noura</b>
+Merge made by the &#x27;ort&#x27; strategy.</pre><p>The reviewer was satisfied, the branch was merged and the file is on <code>main</code>.</p></li><li><pre><b>$ git branch -d student/noura</b>
+Deleted branch student/noura (was 42d0783).</pre><p>The branch is deleted after the merge. Its commits stay in the history.</p></li></ol></div></section>
+  <section class="s wrap halves leak"><div><h2>Deleting the file does not delete the password</h2><p>A file with a password was committed and then deleted. It is gone from the folder and still in the history, where anyone who can reach the repository can read it.</p><p>If this happens to you, change the password itself first. Then ask for help with the history.</p></div><div class="term"><pre tabindex="0"><b>$ git rm keys.txt</b>
+<b>$ git commit -m &quot;Delete the password&quot;</b>
+[main 99bf628] Delete the password
+<b>$ ls</b>
+notes.txt
+<b>$ git show HEAD~1:keys.txt</b>
+password = invented-for-this-page</pre></div></section>
+  <section class="s wrap"><h2>What you do in each part, and what you leave with</h2><div class="scroll"><table class="tab stack day"><thead><tr><th scope="col">Part</th><th scope="col">What you do</th><th scope="col">What you leave with</th></tr></thead><tbody><tr><th scope="row"><a href="../labs.html#lab-1">Lab 1</a></th><td data-h="What you do">Make a repository with a README, a <code>.gitignore</code> and the first file of the project</td><td data-h="What you leave with">A repository that tells someone new what it is for and where to begin</td></tr><tr><th scope="row"><a href="../labs.html#lab-2">Lab 2</a></th><td data-h="What you do">Change one file on a branch</td><td data-h="What you leave with">One commit with a clear message</td></tr><tr><th scope="row"><a href="../labs.html#lab-3">Lab 3</a></th><td data-h="What you do">Propose the change, have a partner review it, then merge it</td><td data-h="What you leave with">A pull request with a review comment on it</td></tr><tr><th scope="row"><a href="../labs.html#lab-4">Lab 4</a></th><td data-h="What you do">Write an issue, put it on a board and read a GitHub Actions workflow</td><td data-h="What you leave with">An issue whose criteria can be tested, and a check you can explain</td></tr><tr><th scope="row"><a href="https://github.com/SiteQ8/mgh-900-github-foundations/blob/main/challenge.md">Final challenge</a></th><td data-h="What you do">Do all of it again around one small improvement</td><td data-h="What you leave with">The whole workflow, done once on your own</td></tr></tbody></table></div></section>
+  <section class="s wrap halves"><div><h2>Before you begin</h2><ul class="limits"><li>Have a GitHub account you can practise with.</li><li>Think of a small project with nothing private in it.</li><li>Choose how you will work: the browser, GitHub Desktop or git on your computer. All three are fine.</li><li>Keep passwords, keys, customer data and work files out of the exercises.</li></ul><a class="btn" href="../labs.html#lab-1">Open lab 1</a></div><div><h2>What the labs leave out</h2><ul class="limits"><li>There is no merge conflict in them, which is what happens when two people change the same line.</li><li>Lab 3 cannot be finished alone. Agree with a partner who will review your work before you start.</li><li>The site never looks into your repository. You tick your own progress, and the ticks stay in your browser.</li><li>The labs are in English.</li></ul></div></section>
+  <section class="s wrap two"><h2>In the book</h2><p>Chapter 9 of my textbook, <a href="https://cyberingulf.3li.info/">Cybersecurity in the Gulf</a>, has the pull request, the review and the automatic check in this order, because every delivery pipeline stands on them. It also explains why deleting a leaked password is not enough. Chapter 21 sends newcomers to the four labs.</p></section>
 </main>
-<footer class="foot">
-  <div class="wrap">
-    <div><h2>Disclaimer</h2><p>This is independent course material by Ali AlEnezi and it does not represent GitHub. You do the exercises in a repository of your own, so keep passwords, keys and work files out of it, because anyone can read a public repository.</p></div>
-    <ul>
-      <li><a href="../">Home</a></li>
-      <li><a href="https://github.com/SiteQ8/mgh-900-github-foundations">Code on GitHub</a></li>
-      <li><a href="https://github.3li.info">All the tools</a></li>
-    </ul>
-  </div>
-</footer>
+<footer class="foot"><div class="wrap"><div><p>This course is the work of <a href="https://3li.info">Ali AlEnezi</a>, a senior security architect in Kuwait. It is independent and does not represent GitHub.</p></div><ul><li><a href="https://github.com/SiteQ8/mgh-900-github-foundations">Code on GitHub</a></li><li><a href="https://github.3li.info/">My other tools</a></li></ul></div></footer>
 </body>
 </html>
